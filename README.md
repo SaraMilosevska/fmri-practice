@@ -5,9 +5,9 @@ Notebooks for learning fMRI analysis by simulating data.
 | Notebook | What it covers |
 |---|---|
 | [01_GLM_dartbrains](notebooks/01_GLM_dartbrains.ipynb) | Introduction to the GLM with a simulated voxel, by Luke Chang (DartBrains) |
-| [02_parameter_recovery](notebooks/02_parameter_recovery.ipynb) | Can we recover known brain responses at a TR of 1.1 s and 1.8 s? |
+| [02_parameter_recovery](notebooks/02_parameter_recovery.ipynb) | Would Trach et al. (2026) still have found cerebellar reward signals with a TR of 1.8 s instead of 1.0 s? |
 
-The task timings and noise levels in notebook 02 are placeholders, so its results do not apply to a real study yet.
+Notebook 02 uses the real event timings from [Trach et al.](https://github.com/jetrach/CBPE_RL_public). It downloads them into `data/`, which is not uploaded here because their repository has no licence. It does not use our own task yet.
 
 ## Setup
 
